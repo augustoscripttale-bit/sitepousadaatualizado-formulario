@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>pousadaecafe.com</title>
+    <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body class="formulario-body">
+    <video autoplay muted loop playsinline>
+        <source src="videos/stock-footage-plantation-field-in-monte-santo-minas-gerais-brazil-breathtaking-landscape-of-forest-trees-in-the.webm" type="video/mp4">
+    </video>
+
+    <header>
+        <div class="logo">
+            <div class="logo-icon">&#8962</div>
+            <div>
+                <h2>POUSADA & CAFÉ</h2>
+                <span>NA ROÇA</span>
+            </div>
+        </div>
+        
+        <input type="checkbox" id="menu-toggle">
+
+        <label for="menu-toggle" class="menu-btn">
+        ☰
+        </label>
+
+        <nav>
+            <a class="botao-formulario" href="index.html">voltar</a>
+        </nav>
+    </header>
+
+    <div class="reserva-container">
+        <form class="form-reserva">
+            <h1>faça sua reserva</h1>
+            <div class="campo">
+                <label for="nome">Nome completo</label>
+                <input type="text" id="nome" name="nome" placeholder="Digite seu nome" required>
+            </div>
+
+            <div class="campo">
+                <label for="email">E-mail</label>
+                <input type="email" id="email" name="email" placeholder="Digite seu e-mail" required>
+            </div>
+
+            <div class="campo">
+                <label for="telefone">Telefone</label>
+                <input type="tel" id="telefone" name="telefone" placeholder="(00) 00000-0000" required>
+            </div>
+
+            <div class="campo">
+                <label for="acomodacao">Acomodação</label>
+                <select id="acomodacao" name="acomodacao" required>
+                    <option value="">Escolha uma acomodação</option>
+                    <option value="solteiro">Suíte Solteiro</option>
+                    <option value="casal">Suíte Casal</option>
+                    <option value="familia">Suíte Família</option>
+                    <option value="bangalo">Bangalô</option>
+                </select>
+            </div>
+
+            <div class="datas">
+                <div class="campo">
+                    <label for="entrada">Entrada</label>
+                    <input type="date" id="entrada" name="entrada" required>
+                </div>
+
+                <div class="campo">
+                    <label for="saida">Saída</label>
+                    <input type="date" id="saida" name="saida" required>
+                </div>
+            </div>
+
+            <div class="campo">
+                <label for="hospedes">Quantidade de hóspedes</label>
+                <input type="number" id="hospedes" name="hospedes" min="1" max="10" placeholder="Ex: 2" required>
+            </div>
+
+            <div class="campo">
+                <label for="mensagem">Observações</label>
+                <textarea id="mensagem" name="mensagem" placeholder="Alguma observação ou pedido especial?"></textarea>
+            </div>
+
+            <button type="submit">Solicitar reserva</button>
+
+            <div id="resultado" class="resultado-orcamento"></div>
+        </form>
+    
+        <div class="info-pousada">
+            <div class="tituloima">
+                <h2>POUSADA<br/>&<br/>CAFÉ</h2>
+
+                <img src="images/logocafezin.png" alt="">
+            </div>
+        
+            <p class="descricao-pousada">
+                Um lugar tranquilo para descansar, aproveitar a natureza
+                e conhecer as belezas de Carrancas.
+            </p>
+        
+            <div class="info-item">
+                <strong>Localização</strong>
+                <p>Carrancas - Minas Gerais</p>
+            </div>
+        
+            <div class="info-item">
+                <strong>Endereço</strong>
+                <p>Estrada do Retiro, Km 4 - Zona Rural</p>
+            </div>
+        
+            <div class="info-item">
+                <strong>E-mail</strong>
+                <p>contato@narocapousada.com</p>
+            </div>
+        
+            <div class="info-item">
+                <strong>Telefone</strong>
+                <p>(35) 99999-1234</p>
+            </div>
+        
+            <div class="info-item">
+                <strong>Horário de atendimento</strong>
+                <p>Todos os dias, das 08h às 20h</p>
+            </div>
+        
+            <div class="info-item">
+                <strong>Check-in</strong>
+                <p>A partir das 14h</p>
+            </div>
+        
+            <div class="info-item">
+                <strong>Check-out</strong>
+                <p>Até às 12h</p>
+            </div>
+        
+            <div class="info-item">
+                <strong>Café da manhã</strong>
+                <p>Servido das 07h às 10h</p>
+            </div>
+        
+        </div>
+    
+    </div>
+    <script src="js/reservas.js"></script>
+</body>
+<html>
